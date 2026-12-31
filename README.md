@@ -1,107 +1,26 @@
-# MERN Ecommerce 🛒
+# MERN E-commerce (study copy)
 
-A **full-stack** eCommerce application built using the **MERN stack (MongoDB, Express.js, React, Node.js)** with modern UI, state management, caching, and payment integration.
+**The original project is [MERN_Ecommerce by StevenSriram](https://github.com/StevenSriram/MERN_Ecommerce), and the application code is theirs.** I keep this copy to study how a full MERN store fits together. It is not my own work.
 
-## 🚀 Features
+## What the app covers
 
-✅ **Shadcn UI** - Modern, customizable component library for a sleek design  
-✅ **Redux Toolkit** - Efficient state management for cart, authentication, and more  
-✅ **Node Cache** - Caching mechanism to improve performance  
-✅ **Faker.js** - Generates fake product data for testing  
-✅ **Web3Forms** - Contact form with email functionality  
-✅ **Cloudinary** - Cloud-based image upload and management  
-✅ **PayPal** - Secure online payment gateway integration
+- Product listing, search, cart, addresses, orders and reviews
+- Admin pages for products and orders
+- JWT sign-in, Cloudinary image upload and PayPal checkout
 
----
+Built with React, Redux Toolkit, Express and MongoDB.
 
-## 🛠️ Tech Stack
+## My changes
 
-| Frontend     | Backend | Database   | Others        |
-| ------------ | ------- | ---------- | ------------- |
-| React.js     | Node.js | MongoDB    | Redux Toolkit |
-| Shadcn UI    | Express | Mongoose   | Node Cache    |
-| React Router | JWT     | Cloudinary | PayPal API    |
+- The contact form key now comes from the `VITE_WEB3FORMS_KEY` environment variable instead of being written in the code.
 
----
-
-## 📸 Screenshots
-
-(Include screenshots of the homepage, product page, cart, checkout, etc.)
-
----
-
-## 🏗️ Installation
-
-### 1️⃣ Clone the Repository
+## Run it
 
 ```bash
-git clone https://github.com/StevenSriram/MERN_Ecommerce.git
-cd MERN_Ecommerce
-```
-
-### 2️⃣ Install Dependencies
-
-#### 📌 Backend
-
-```bash
+git clone https://github.com/SAHAYAHENIHT/MERN_ECOMMERCE.git
+cd MERN_ECOMMERCE
 npm install
+npm install --prefix Frontend
 ```
 
-#### 📌 Frontend
-
-```bash
-cd frontend
-npm install
-```
-
----
-
-## 🚀 Usage
-
-### ▶ Start Backend Server
-
-```bash
-npm run start
-```
-
-### ▶ Start Frontend Server
-
-```bash
-npm run dev
-```
-
----
-
-## 🔑 Environment Variables
-
-Create a `.env` file in the **root** directory and add the following:
-
-```plaintext
-checkout demo.env.txt file
-```
-
----
-
-## 🔗 Integrations
-
-✅ **Shadcn UI** → [Component Library](https://ui.shadcn.com/)  
-✅ **Redux Toolkit** → [State Management](https://redux-toolkit.js.org/)  
-✅ **Node Cache** → [Caching](https://www.npmjs.com/package/node-cache)  
-✅ **Faker.js** → [Data Generator](https://fakerjs.dev/)  
-✅ **Web3Forms** → [Send Email](https://web3forms.com/)  
-✅ **Cloudinary** → [Image Upload](https://console.cloudinary.com/)  
-✅ **PayPal** → [Payment Gateway](https://developer.paypal.com/)
-
----
-
-## 📝 License
-
-This project is licensed under the **MIT License**.
-
----
-
-## 👨‍💻 Author
-
-[SAHAYA HENITH](https://github.com/SAHAYAHENIHT/MERN_ECOMMERCE)
-
-💙 If you like this project, give it a ⭐ on GitHub! 🚀
+Copy the settings listed in `demo.env.txt` into a `.env` file with your own values, and add `VITE_WEB3FORMS_KEY=<your key>` to `Frontend/.env`. Then run `npm run start` for the server and `npm run dev` inside `Frontend` for the site.

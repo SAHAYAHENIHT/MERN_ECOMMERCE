@@ -185,4 +185,4 @@ export const discountFormControls = [
 ];
 
 // * Web3Forms
-export const ACCESS_TOKEN = "c9a99748-858d-4330-bcb8-30d967267ad2";
+export const ACCESS_TOKEN = import.meta.env.VITE_WEB3FORMS_KEY;
